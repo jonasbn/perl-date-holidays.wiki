@@ -1,8 +1,6 @@
 # Travis CI
 
-This repository is using Travis CI for Continuous Integration
-
-Please see: 
+This repository is using Travis CI for Continuous Integration. Please see: [travis-ci.org](https://travis-ci.org/github/jonasbn/perl-date-holidays).
 
 Travis CI is configured to communicate jobs to Slack
 
