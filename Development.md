@@ -1,3 +1,13 @@
+# Preparing to Release
+
+Since we want uniform version numbers across the components included in the distribution, I always exchange the previous release version number for the upcoming, like so:
+
+```bash
+$ find lib -name "*.pm" | xargs perl -pi -e "s/1\.20/1\.21/g"
+```
+
+:warning: Do be careful if version numbers are used else where, like in the ACKNOWLEDGEMENTS section or similar.
+
 # Tips
 
 The test suite is quite noisy, so it is often easier to inspect it after the test run has completed.
