@@ -1,1 +1,1 @@
-[Date::Holidays](https://jonasbn.github.io/perl-date-holidays/)
+[Website](https://jonasbn.github.io/perl-date-holidays/) - [GitHub](https://github.com/jonasbn/perl-date-holidays) - [MetaCPAN](https://metacpan.org/pod/Date::Holidays)
