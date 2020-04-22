@@ -8,6 +8,14 @@ $ find lib -name "*.pm" | xargs perl -pi -e "s/1\.20/1\.21/g"
 
 :warning: Do be careful if version numbers are used else where, like in the ACKNOWLEDGEMENTS section or similar.
 
+The same recipe can be used for copyright year:
+
+```bash
+$ find lib -name "*.pm" | xargs perl -pi -e "s/\-2019/\-2020/g"
+```
+
+Make than an annual celebration :tada: 
+
 # Tips
 
 The test suite is quite noisy, so it is often easier to inspect it after the test run has completed.
