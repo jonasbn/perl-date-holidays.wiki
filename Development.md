@@ -8,3 +8,10 @@ You can accomplish this by redirecting all output into a file and then using you
 $ dzil test >run.txt 2>&1
 $ less run.txt
 ```
+
+If you just want to see the output of the test run, not the diagnostics
+
+```bash
+$ dzil test --verbose 2>/dev/null
+```
+
